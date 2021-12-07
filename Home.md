@@ -1,1 +1,1 @@
-HzGuide 클래스에 대한 매뉴얼을 https://yihoze.github.io/에서 볼 수 있다.
+HzGuide 클래스에 대한 매뉴얼을 https://yihoze.github.io 에서 볼 수 있다.
